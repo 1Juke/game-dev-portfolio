@@ -124,16 +124,14 @@ engine.
 ## Video editing
 *Premiere Pro, After Effects*
 
-I also handled the video editing for our projects (trailers and promo videos), and I'm comfortable
+I also handled the video editing , and I'm comfortable
 working in Adobe tools - Premiere Pro and After Effects.
 
 ---
 
 ## The projects
-
-Most of this work comes from a two-person indie team making small games over a few years. One of
-them was a complete, released project: a first-person horror game we published on itch.io and later
-chose to take down. I worked on its audio, UI and atmosphere.
+released project: a first-person horror game we published on itch.io and later
+chose to take down. 
 
 ![First-person horror game - candlelit room](games/horror-candles.png)
 
